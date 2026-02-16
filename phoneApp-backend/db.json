@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ahmed",
+      "age": 29,
+      "gender": "male",
+      "city": "tanta"
+    },
+    {
+      "id": "2",
+      "name": "Sherif",
+      "age": 35,
+      "gender": "male",
+      "city": "tanta"
+    },
+    {
+      "id": "3",
+      "name": "Yamen",
+      "age": 2,
+      "gender": "male",
+      "city": "tanta"
+    },
+    {
+      "id": "4",
+      "name": "Toto",
+      "age": 1,
+      "gender": "Female",
+      "city": "tanta"
+    },
+    {
+      "id": "3373",
+      "name": "Basmala",
+      "age": "22",
+      "gender": "Female",
+      "city": "Cairo"
+    }
+  ]
+}

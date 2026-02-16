@@ -1,0 +1,13 @@
+.button {
+  color: white;
+  border: none;
+  font-size: 16px;
+  padding: 10px;
+  border-radius: 4px;
+}
+.primary {
+  background: #28a745;
+}
+.dangerous {
+  background: red;
+}

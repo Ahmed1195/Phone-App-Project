@@ -1,0 +1,10 @@
+.input {
+  display: block;
+  margin: 5px 0;
+  padding: 3px;
+  border-radius: 5px;
+  font-size: 17px;
+  border: 1px solid gray;
+  height: 38px;
+  width: 100%;
+}
